@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Faz a página se ajustar bem ao tamanho da tela do celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campo de Girassóis</title>
+  <!-- CSS externo: liga o arquivo .css a esta página -->
+  <link rel="stylesheet" href="./girassol.css">
+</head>
+<body>
+
+  <!-- Cabeçalho da página -->
+  <header class="topo">
+    <h1>🌻 Campo de Girassóis</h1>
+    <p>Um cantinho tranquilo no meio do campo</p>
+  </header>
+
+  <!-- Menu de navegação (usa Flexbox em linha) -->
+  <nav class="menu">
+    <a href="#sobre">Box Model</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#dia">Um dia no campo</a>
+  </nav>
+
+  <main>
+
+    <!-- Seção 1: exemplo do Box Model -->
+    <section id="sobre">
+      <h2>O Box Model do girassol</h2>
+      <div class="caixa-exemplo">
+        <!-- Esta caixa usa content, padding, border e margin -->
+        <p>Esta caixa tem <strong>content</strong> (o texto), <strong>padding</strong> (espaço dentro),
+        <strong>border</strong> (a borda amarela) e <strong>margin</strong> (espaço fora).</p>
+      </div>
+    </section>
+
+    <!-- Seção 2: galeria com cartões organizados pelo Flexbox -->
+    <section id="galeria">
+      <h2>Galeria do campo</h2>
+      <div class="galeria">
+        <div class="cartao">
+          <div class="figura">🌻</div>
+          <h3>Girassol</h3>
+          <p>Vira o rosto para acompanhar o sol durante o dia.</p>
+        </div>
+        <div class="cartao">
+          <div class="figura">🐝</div>
+          <h3>Abelha</h3>
+          <p>Visita as flores e leva o pólen de uma para outra.</p>
+        </div>
+        <div class="cartao">
+          <div class="figura">🌾</div>
+          <h3>Trigo</h3>
+          <p>Balança com o vento e dourado como o fim da tarde.</p>
+        </div>
+        <div class="cartao">
+          <div class="figura">🦋</div>
+          <h3>Borboleta</h3>
+          <p>Pousa leve entre as pétalas amarelas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 3: três momentos do dia, Flexbox com espaço entre os itens -->
+    <section id="dia">
+      <h2>Um dia no campo</h2>
+      <div class="momentos">
+        <div class="momento">
+          <h3>🌅 Manhã</h3>
+          <p>O orvalho brilha nas folhas.</p>
+        </div>
+        <div class="momento">
+          <h3>☀️ Tarde</h3>
+          <p>Os girassóis ficam bem abertos.</p>
+        </div>
+        <div class="momento">
+          <h3>🌙 Noite</h3>
+          <p>O campo descansa em silêncio.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>🌻 Projeto de exemplo – Box Model e Flexbox 🌻</p>
+  </footer>
+
+</body>
+</html>
