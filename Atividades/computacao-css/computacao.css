@@ -1,0 +1,117 @@
+/* ===== Seletor de TAG: vale para todos os elementos daquela tag ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0d1b2a;          /* azul bem escuro */
+  color: #e0e1dd;                     /* texto claro */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+h1 {
+  font-size: 2.2rem;                  /* rem: relativo ao tamanho base */
+  color: #066036;                     /* verde "terminal" */
+}
+
+h2 {
+  color: #066036;
+  text-align: center;
+}
+
+h3 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+/* ===== Seletores de ID (#): elementos únicos ===== */
+#cabecalho {
+  background-color: #1b263b;
+  text-align: center;                 /* alinhamento horizontal do texto */
+  padding: 30px;
+  border-bottom: 4px solid #066036;
+}
+
+#menu {
+  background-color: #415a77;
+  text-align: center;
+  padding: 12px;
+}
+
+#menu a {
+  display: inline;                    /* links lado a lado, na mesma linha */
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;                     /* espaço à esquerda e à direita */
+}
+
+#rodape {
+  background-color: #1b263b;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Elemento fixo: não sai do lugar mesmo rolando a página */
+#selo-fixo {
+  position: fixed;                    /* fixo na tela */
+  bottom: 15px;
+  right: 15px;
+  background-color: #066036;
+  color: #0d1b2a;
+  padding: 8px 14px;
+  border: 2px solid white;
+  font-weight: bold;
+}
+
+/* ===== Seletores de CLASSE (.): o mesmo estilo em vários elementos ===== */
+.texto {
+  width: 600px;                       /* largura */
+  margin: 0 auto 20px auto;           /* top right bottom left (auto centraliza) */
+  text-align: justify;                /* texto justificado */
+}
+
+.linha {
+  display: flex;                      /* itens lado a lado */
+  flex-wrap: wrap;                    /* quebra a linha se faltar espaço */
+  justify-content: center;
+  gap: 20px;
+}
+
+.cartao {
+  position: relative;                 /* serve de referência para a .etiqueta */
+  display: block;
+  width: 260px;
+  padding: 20px;                      /* espaço interno */
+  margin: 10px;                       /* espaço externo */
+  background-color: #1b263b;
+  border: 2px solid #415a77;          /* espessura, estilo e cor */
+}
+
+.etiqueta {
+  position: absolute;                 /* posicionada dentro do .cartao */
+  top: 10px;
+  right: 10px;
+  background-color: #066036;
+  color: #0d1b2a;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 8px;
+}
+
+.codigo {
+  background-color: #000000;
+  color: #00ff88;
+  font-family: 'Courier New', monospace;   /* fonte de código */
+  font-size: 13px;
+  padding: 10px;
+  border: 1px solid #066036;
+}
+
+.destaque {
+  color: #00ff88;
+  font-weight: bold;
+}

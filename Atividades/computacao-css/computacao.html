@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Mundo da Computação</title>
+
+  <!-- CSS EXTERNO: forma mais recomendada, liga o arquivo .css -->
+  <link rel="stylesheet" href="./computacao.css">
+
+  <!-- CSS INTERNO: regra escrita dentro da própria página (vale só aqui) -->
+  <style>
+    .aviso {
+      color: #ffd166;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Elemento fixo: fica sempre no canto da tela (position: fixed) -->
+  <div id="selo-fixo">v1.0</div>
+
+  <!-- ID: usado em elemento único da página -->
+  <header id="cabecalho">
+    <h1>Mundo da Computação</h1>
+    <p>Do código em C até a placa de circuito</p>
+  </header>
+
+  <!-- Menu: links com display: inline -->
+  <nav id="menu">
+    <a href="#software">Software</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#embarcados">Embarcados</a>
+  </nav>
+
+  <main>
+
+    <!-- ===== SOFTWARE ===== -->
+    <section id="software">
+      <h2>Software e Linguagens</h2>
+      <p class="texto">
+        Software é o conjunto de instruções que diz ao computador o que fazer.
+        Linguagens como C e C++ são muito usadas quando é preciso desempenho e
+        controle sobre a máquina.
+      </p>
+
+      <div class="linha">
+        <!-- CLASSE: o mesmo estilo (.cartao) aplicado em vários elementos -->
+        <div class="cartao">
+          <span class="etiqueta">C</span>
+          <h3>Linguagem C</h3>
+          <p>Simples e rápida. Base de sistemas operacionais e de muito firmware.</p>
+          <pre class="codigo">#include &lt;stdio.h&gt;
+
+int main() {
+  printf("Ola, mundo!");
+  return 0;
+}</pre>
+        </div>
+
+        <div class="cartao">
+          <span class="etiqueta">C++</span>
+          <h3>Linguagem C++</h3>
+          <p>Evolução do C com classes e objetos. Usada em jogos e sistemas grandes.</p>
+          <pre class="codigo">#include &lt;iostream&gt;
+
+int main() {
+  std::cout &lt;&lt; "Ola, mundo!";
+  return 0;
+}</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HARDWARE ===== -->
+    <section id="hardware">
+      <h2>Hardware</h2>
+      <p class="texto">
+        Hardware é a parte física: processador, memória e as placas de circuito
+        impresso (PCI), que ligam os componentes por trilhas de cobre.
+      </p>
+
+      <div class="linha">
+        <div class="cartao">
+          <span class="etiqueta">PCB</span>
+          <h3>Placa de Circuito Impresso</h3>
+          <p>Base onde ficam soldados resistores, capacitores e chips.</p>
+        </div>
+
+        <div class="cartao">
+          <span class="etiqueta">CPU</span>
+          <h3>Processador</h3>
+          <p>O "cérebro" que executa as instruções dos programas.</p>
+        </div>
+
+        <div class="cartao">
+          <span class="etiqueta">RAM</span>
+          <h3>Memória</h3>
+          <p>Guarda os dados que o programa está usando naquele momento.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SISTEMAS EMBARCADOS ===== -->
+    <section id="embarcados">
+      <h2>Sistemas Embarcados e Firmware</h2>
+      <p class="texto">
+        Um sistema embarcado é um computador pequeno dentro de um produto, como
+        um relógio, um eletrodoméstico ou um sensor. O programa que roda nele é
+        chamado de <span class="destaque">firmware</span>.
+      </p>
+
+      <div class="linha">
+        <div class="cartao">
+          <span class="etiqueta">UNO</span>
+          <h3>Arduino</h3>
+          <p>Placa ótima para aprender, programada pela Arduino IDE.</p>
+          <pre class="codigo">void setup() {
+  pinMode(13, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(13, HIGH);
+  delay(1000);
+  digitalWrite(13, LOW);
+  delay(1000);
+}</pre>
+        </div>
+
+        <div class="cartao">
+          <span class="etiqueta">ESP32</span>
+          <h3>ESP32</h3>
+          <p>Microcontrolador com Wi-Fi e Bluetooth, muito usado em projetos de IoT.</p>
+          <p class="aviso">Dica: também pode ser programado pela Arduino IDE.</p>
+        </div>
+      </div>
+
+      <!-- CSS IN-LINE: estilo direto no elemento, só para ajuste pontual -->
+      <p style="color: rgb(169, 17, 17); font-size: 20px; text-align: center;">
+        Atenção: confira a tensão da placa antes de ligar!
+      </p>
+    </section>
+
+  </main>
+
+  <footer id="rodape">
+    <p>Projeto de exemplo – Introdução ao CSS</p>
+  </footer>
+
+</body>
+</html>
