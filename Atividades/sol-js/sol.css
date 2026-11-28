@@ -1,0 +1,103 @@
+/* ===== Geral ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff8dc;       /* amarelo claro (dia) */
+  color: #5a3e00;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+header {
+  background-color: #ffb703;       /* amarelo forte */
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+footer {
+  background-color: #fb8500;       /* laranja */
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+button {
+  background-color: #fb8500;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d97100;
+}
+
+input {
+  padding: 6px;
+  width: 80px;
+}
+
+/* ===== Layout com Flexbox ===== */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.cartao {
+  width: 280px;
+  padding: 15px;
+  background-color: white;
+  border: 3px solid #ffb703;
+  text-align: center;
+}
+
+.aviso {
+  font-size: 12px;
+  color: #888;
+}
+
+/* ===== O Sol clicável ===== */
+#sol {
+  font-size: 80px;
+  cursor: pointer;
+}
+
+/* ===== Listas ===== */
+ul {
+  text-align: left;
+  padding-left: 20px;
+}
+
+/* ===== Raios criados pelo JavaScript ===== */
+#raios {
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+/* ===== Modo noite: classe adicionada pelo JavaScript ===== */
+body.noite {
+  background-color: #0b1d3a;
+  color: #e0e1dd;
+}
+
+body.noite .cartao {
+  background-color: #1b2a49;
+  border-color: #fb8500;
+}
+
+body.noite header {
+  background-color: #1b2a49;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Projeto Sol</title>
+  <link rel="stylesheet" href="./sol.css">
+</head>
+<body>
+
+  <header>
+    <h1>☀️ Projeto Sol</h1>
+    <p>Um pouquinho de JavaScript sob o sol</p>
+    <!-- Botão que alterna entre modo dia e modo noite -->
+    <button id="botao-modo">Ativar modo noite</button>
+  </header>
+
+  <main>
+
+    <!-- 1. Sol clicável: contador, if/else e operador ternário -->
+    <section class="cartao">
+      <h2>Clique no Sol</h2>
+      <div id="sol">☀️</div>
+      <p id="mensagem-sol">Clique no Sol para começar.</p>
+      <button id="botao-zerar">Zerar cliques</button>
+    </section>
+
+    <!-- 2. Fase do dia: input, função e condicionais -->
+    <section class="cartao">
+      <h2>Onde está o Sol?</h2>
+      <p>Digite uma hora (0 a 23):</p>
+      <input type="number" id="campo-hora" placeholder="Ex.: 14">
+      <button id="botao-hora">Descobrir</button>
+      <p id="resultado-hora"></p>
+    </section>
+
+    <!-- 3. Fatos sobre o Sol: array, forEach e repetição -->
+    <section class="cartao">
+      <h2>Fatos sobre o Sol</h2>
+      <p id="fato-atual">Clique no botão para ver um fato.</p>
+      <button id="botao-fato">Próximo fato</button>
+      <ul id="lista-fatos"></ul>
+    </section>
+
+    <!-- 4. Cidades e índice UV: array de objetos, filter e métodos -->
+    <section class="cartao">
+      <h2>Índice UV nas cidades</h2>
+      <p class="aviso">Valores fictícios, só para treinar.</p>
+      <button id="botao-todas">Mostrar todas</button>
+      <button id="botao-altas">Só UV alto (8 ou mais)</button>
+      <ul id="lista-cidades"></ul>
+    </section>
+
+    <!-- 5. Raios de sol: for e criação de elementos -->
+    <section class="cartao">
+      <h2>Quantos raios?</h2>
+      <p>Digite uma quantidade (máximo 20):</p>
+      <input type="number" id="campo-raios" placeholder="Ex.: 5">
+      <button id="botao-raios">Criar raios</button>
+      <div id="raios"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Projeto de exemplo – JavaScript básico</p>
+  </footer>
+
+  <!-- JS externo: vinculado com a tag script e o atributo src -->
+  <script src="./sol.js"></script>
+</body>
+</html>
